@@ -1,22 +1,114 @@
+---
+/* ===========================
+   IMPORTS DE COMPONENTES Y FUENTES
+   =========================== */
+import '@fontsource-variable/orbitron';
+import Header from '../components/Header.astro';
+import Efecct from '../components/Efecct.astro';
+import BlueScrollComponent from '../components/BlueScrollComponent.jsx';
+import WhiteScrollComponent from '../components/WhiteScrollComponent';
+import BlueScrollComponentMobile from '../components/BlueScrollComponentMobile.jsx';
+import WhiteScrollComponentMobile from '../components/WhiteScrollComponentMobile.jsx';
+import About from '../components/About.astro';
+import CardParallax from '../components/Cards.astro';
+import Team from '../components/Team.astro';
+import Contact from '../components/contact.astro';
+---
+
 <!doctype html>
-<html lang="en">
-	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
-	</head>
-	<body>
-		<slot />
-	</body>
+<html lang="en" class="h-full">
+  <head>
+    <!-- ===========================
+         METADATOS Y FUENTES
+         =========================== -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <meta name="generator" content={Astro.generator} />
+    <title>Astro Basics</title>
+  </head>
+  <body class="h-full">
+    <slot />
+    <!-- ===========================
+         HEADER Y EFECTO SUPERIOR
+         =========================== -->
+    <Header/>
+    <Efecct />
+
+    <!-- ===========================
+         HEADER Y EFECTO SUPERIOR
+         =========================== -->
+    <Header />
+    <Efecct />
+
+    <!-- ===========================
+         FRANJAS CRUZADAS - RESPONSIVO
+         =========================== -->
+
+    <!-- === VERSIÓN ESCRITORIO === -->
+    <div class="hidden md:block">
+      <!-- Franja blanca (superior) -->
+      <div class="relative w-full overflow-visible h-[90px]">
+        <div style="transform: skewY(7deg); transform-origin: top left; height: 100%;">
+          <WhiteScrollComponent client:only="react" text="AZER0" />
+        </div>
+      </div>
+      <br><br>
+      <!-- Franja azul (inferior) -->
+      <div class="relative w-full overflow-visible h-[90px]">
+        <div style="transform: skewY(-2deg); transform-origin: top left; height: 100%;">
+          <BlueScrollComponent client:only="react" text="AZER0" />
+        </div>
+      </div>
+    </div>
+
+<!-- === VERSIÓN MÓVIL === -->
+<div class="md:hidden relative z-0">
+  <!-- Franja blanca -->
+  <div class="relative w-full overflow-visible h-[60px] z-0">
+    <div
+      class="translate-y-[10px]"
+      style="transform: skewY(9deg); transform-origin: top left; height: 100%;"
+    >
+      <WhiteScrollComponentMobile client:only="react" text="AZER0" />
+    </div>
+  </div>
+
+  <!-- Franja azul -->
+  <div class="relative w-full overflow-visible h-[60px] -mt-3 z-10">
+    <div
+      style="transform: skewY(-3deg); transform-origin: top left; height: 100%;"
+    >
+      <BlueScrollComponentMobile client:only="react" text="AZER0" />
+    </div>
+  </div>
+</div>
+
+
+
+<br><br>
+    <!-- ===========================
+         SECCIÓN ABOUT
+         =========================== -->
+  <About class="mt-12" />
+
+    <!-- ===========================
+         SECCIÓN DE CARDS PARALLAX
+         =========================== -->
+    <CardParallax/>
+
+    <!-- ===========================
+         SECCIÓN DE EQUIPO
+         =========================== -->
+    <div class="my-[156px]">
+      <Team />
+    </div>
+
+    <!-- ===========================
+         SECCIÓN DE CONTACTO
+         =========================== -->
+    <Contact />
+  </body>
 </html>
 
-<style>
-	html,
-	body {
-		margin: 0;
-		width: 100%;
-		height: 100%;
-	}
-</style>

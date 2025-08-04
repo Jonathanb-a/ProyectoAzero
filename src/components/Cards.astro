@@ -1,0 +1,160 @@
+---
+import { Image } from 'astro:assets';
+---
+
+<!-- ===========================
+     CONTENEDOR GENERAL DE CARDS
+     =========================== -->
+<div class="min-h-screen flex flex-col items-center gap-[30px] bg-white py-10 px-4">
+
+  <!-- ===========================
+       CARD PARALLAX
+       =========================== -->
+  <div class="w-full max-w-[1220px] h-auto bg-[#1E1E1E] rounded-[30px] border border-[#1E1E1E] flex flex-col md:flex-row items-center justify-between px-6 md:px-16 py-10 relative overflow-hidden">
+    
+    <!-- Columna izquierda -->
+    <div class="w-full md:max-w-[500px] text-white space-y-6 z-10">
+      <!-- Logo Parallax -->
+      <Image
+        src="https://res.cloudinary.com/dr15aiey9/image/upload/v1751644517/logo_5_isbgya.png"
+        alt="Parallax logo"
+        width={97}
+        height={12}
+        class="w-[97px] h-auto object-contain"
+        loading="lazy"
+      />
+
+      <!-- Título -->
+      <h2 class="font-clash text-[36px] font-bold leading-[100%] tracking-normal uppercase">
+        +100 PROYECTOS <br />
+        DESARROLLADOS CON <br />
+        ÉXITO
+      </h2>
+
+      <!-- Descripción -->
+      <p class="text-[#AFAC95] text-sm leading-relaxed">
+        Parallax no es una marca más de soluciones digitales,<br>
+        sino que, tiene el objetivo de ser líder en la asesoría y <br>
+        desarrollo de proyectos para micro y pequeñas <br>
+        empresas.
+      </p>
+
+      <!-- Botones -->
+      <div class="flex items-center gap-4 flex-wrap">
+        <a
+          href="#"
+          class="w-[202px] h-[37px] px-5 py-[10px] rounded-[30px] bg-[#EA4125] text-[#1E1E1E]
+                 font-clash font-semibold text-sm leading-[100%] tracking-normal uppercase
+                 hover:bg-[#c7351e] transition duration-300 flex items-center justify-center"
+        >
+          VISITA PARALLAX.LAT
+        </a>
+        <button class="w-[36px] h-[36px] rounded-[30px] border border-[#EA4125] flex items-center justify-center bg-[#EA4125] hover:bg-[#c7351e] transition ml-[-15px]">
+          <svg xmlns="#" class="w-5 h-5 text-[#1E1E1E]" style="transform: rotate(-45deg);" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Columna derecha -->
+    <div class="relative w-full md:w-[500px] h-[300px] md:h-[500px] flex items-center justify-center z-10 mt-10 md:mt-0">
+      <!-- Luz + rejilla decorativa -->
+      <div class="absolute inset-0 z-0 pointer-events-none select-none">
+        <div class="absolute top-1/2 left-1/2 w-[300px] md:w-[400px] h-[300px] md:h-[400px] -translate-x-1/2 -translate-y-1/2 rounded-full"
+          style="background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%); filter: blur(60px);">
+        </div>
+        <div class="absolute inset-0"
+          style="background-image:
+            linear-gradient(to right, rgba(255,255,255,0.03) 1px, transparent 1px),
+            linear-gradient(to bottom, rgba(255,255,255,0.03) 1px, transparent 1px);
+            background-size: 40px 40px;
+            mask-image: radial-gradient(circle, rgba(0,0,0,1) 40%, rgba(0,0,0,0) 80%);
+            -webkit-mask-image: radial-gradient(circle, rgba(0,0,0,1) 40%, rgba(0,0,0,0) 80%);
+          ">
+        </div>
+      </div>
+
+      <!-- Imagen Laptop -->
+      <Image
+        src="https://res.cloudinary.com/dr15aiey9/image/upload/v1751644171/parallax_mockup_1_1_l5adsz.png"
+        alt="Laptop"
+        width={500}
+        height={400}
+        class="relative max-w-full h-auto z-10"
+        loading="lazy"
+      />
+    </div>
+  </div>
+
+  <!-- ===========================
+       CARD TIGRILLOS
+       =========================== -->
+  <div class="relative w-full max-w-[1220px] h-auto md:h-[600px] rounded-[30px] border border-black overflow-hidden">
+
+    <!-- Fondo como imagen -->
+    <Image
+      src="https://res.cloudinary.com/dr15aiey9/image/upload/v1752168661/Group_8_1_lkbtr5.png"
+      alt="Fondo Tigrillos"
+      class="absolute inset-0 w-full h-full object-cover z-0"
+      width={1220}
+      height={600}
+      loading="lazy"
+    />
+
+    <!-- Contenido principal -->
+    <div class="relative z-10 flex flex-col justify-center px-4 md:px-20 py-12 text-white space-y-6 h-full">
+      
+      <!-- Logo Tigrillos -->
+      <Image
+        src="https://res.cloudinary.com/dr15aiey9/image/upload/v1752168662/TIGRILLOS_2_1_wqqqme.png"
+        alt="Logo Tigrillos"
+        width={48}
+        height={48}
+        class="w-12 mb-4"
+        loading="lazy"
+      />
+
+      <!-- Título -->
+      <h2 class="font-clash text-2xl md:text-4xl font-black leading-tight max-w-[600px]">
+        UN SOLO OBJETIVO, SER <span class="text-[#FFD700]"> EL </span><br />
+        <span class="text-[#FFD700]"> MEJOR EQUIPO</span> DE MÉRIDA
+      </h2>
+
+      <!-- Descripción -->
+      <p class="text-sm md:text-base max-w-[400px] leading-relaxed">
+        El equipo que lleva todo Mérida en la sangre, <br />
+        ¡Vive la furia amarilla!
+      </p>
+
+      <!-- Botones -->
+      <div class="flex items-center gap-2 flex-wrap">
+        <!-- Botón principal amarillo -->
+        <a
+          href="#"
+          class="w-[233px] h-[37px] px-5 py-[10px] rounded-[30px] bg-[#FFD700] text-[#1E1E1E]
+                 font-clash font-semibold text-sm leading-[100%] tracking-normal uppercase
+                 hover:bg-yellow-400 transition duration-300 flex items-center justify-center"
+        >
+          QUIERO MÁS INFORMACIÓN
+        </a>
+
+        <!-- Botón circular con flecha -->
+        <button
+          class="w-[36px] h-[36px] rounded-[30px] border border-[#FEDD00] flex items-center justify-center bg-[#FEDD00] hover:bg-[#f3da0b] transition ml-[-8px]"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-[#1E1E1E]" style="transform: rotate(-45deg);" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  body {
+  margin: 0;
+  padding: 0;
+}
+</style>

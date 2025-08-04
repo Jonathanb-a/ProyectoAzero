@@ -1,0 +1,64 @@
+<!-- Efecto azul decorativo para esquina superior derecha SOLO en escritorio -->
+<div class="hidden sm:block absolute top-0 right-0 z-0 pointer-events-none overflow-hidden
+  w-[600px] h-[600px]
+  lg:w-[400px] lg:h-[400px]
+  md:w-[250px] md:h-[250px]">
+
+  <!-- Brillo radial azul -->
+  <div
+    class="absolute rounded-full w-full h-full
+      top-[-150px] right-[-150px]
+      lg:top-[-100px] lg:right-[-100px]
+      md:top-[-60px] md:right-[-60px]"
+    style="
+      background: radial-gradient(circle, rgba(72,255,245,0.25) 0%, rgba(72,255,245,0.10) 40%, transparent 70%);
+      filter: blur(40px);
+    "
+  ></div>
+
+  <!-- Cuadrícula azul con degradado -->
+  <div
+    class="absolute inset-0 z-[-1]"
+    style="
+      background-image:
+        linear-gradient(to right, rgba(72,255,245,0.08) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(72,255,245,0.08) 1px, transparent 1px);
+      background-size: 40px 40px;
+      mask-image: radial-gradient(circle at top right, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 90%);
+      -webkit-mask-image: radial-gradient(circle at top right, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 90%);
+    "
+  ></div>
+</div>
+
+<!-- Efecto azul decorativo para esquina izquierda SOLO en escritorio -->
+<div class="hidden sm:block absolute left-0 z-0 pointer-events-none overflow-visible
+  top-[800px] lg:top-[700px] md:top-[500px]
+  w-[600px] h-[600px]
+  lg:w-[400px] lg:h-[400px]
+  md:w-[250px] md:h-[250px]">
+
+  <!-- Brillo radial azul -->
+  <div
+    class="absolute rounded-full w-full h-full
+      top-[-150px] left-[-150px]
+      lg:top-[-100px] lg:left-[-100px]
+      md:top-[-60px] md:left-[-60px]"
+    style="
+      background: radial-gradient(circle, rgba(72,255,245,0.25) 0%, rgba(72,255,245,0.10) 40%, transparent 70%);
+      filter: blur(40px);
+    "
+  ></div>
+
+  <!-- Cuadrícula azul con degradado -->
+  <div
+    class="absolute inset-0 z-[-1]"
+    style="
+      background-image:
+        linear-gradient(to right, rgba(72,255,245,0.08) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(72,255,245,0.08) 1px, transparent 1px);
+      background-size: 40px 40px;
+      mask-image: radial-gradient(circle at top left, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 90%);
+      -webkit-mask-image: radial-gradient(circle at top left, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 90%);
+    "
+  ></div>
+</div>

@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+/* global.css */
+.font-orbitron {
+  font-family: 'Orbitron Variable', sans-serif;
+  
+}
+
+body {
+  background-color: #f8f9fa;
+}
+
+/* Para rotación de franja blanca (positivo) */
+@media (min-width: 768px) {
+  .white-skew {
+    transform: skewY(7deg);
+    transform-origin: top left;
+  }
+}
+@media (max-width: 767px) {
+  .white-skew {
+    transform: skewY(5deg);
+    transform-origin: top left;
+  }
+}
+
+/* Para rotación de franja azul (negativo) */
+@media (min-width: 768px) {
+  .blue-skew {
+    transform: skewY(-2deg);
+    transform-origin: top left;
+  }
+}
+@media (max-width: 767px) {
+  .blue-skew {
+    transform: skewY(-1.5deg);
+    transform-origin: top left;
+  }
+}
